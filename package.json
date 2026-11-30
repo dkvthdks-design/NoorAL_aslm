@@ -1,0 +1,26 @@
+{
+  "name": "noor-al-islam",
+  "version": "0.1.0",
+  "private": true,
+  "description": "تطبيق إسلامي متكامل يعمل محلياً بالكامل",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "db:init": "node scripts/init-db.mjs",
+    "db:reset": "node scripts/reset-db.mjs",
+    "audio:download": "node scripts/download-audio.mjs",
+    "data:import": "node scripts/import-quran-data.mjs",
+    "test": "node --test"
+  },
+  "keywords": [
+    "islamic",
+    "offline",
+    "quran",
+    "prayer-times"
+  ],
+  "license": "MIT"
+}

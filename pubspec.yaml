@@ -1,0 +1,42 @@
+name: noor_al_islam
+description: "تطبيق إسلامي محلي بالكامل يعمل على Android"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.4.1
+  path_provider: ^2.1.5
+  audioplayers: ^6.2.1
+  http: ^1.2.2
+  path: ^1.9.0
+  adhan: ^2.0.0+1
+  flutter_local_notifications: ^23.0.4
+  timezone: ^0.11.2
+  flutter_timezone: ^5.1.1
+  flutter_compass: ^0.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/quran-uthmani.json
+    - assets/data/chapters.json
+    - assets/data/ar-muyassar.json
+    - assets/data/reciters.json
+    - assets/data/sound-settings.json
+    - assets/data/default-settings.json
+    - assets/data/geo.json
+    - assets/data/adhkar.json
+    - assets/data/quiz-questions.json
+    - assets/audio/sounds/
+    - assets/audio/reciters/
